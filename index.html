@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Álbum da Copa - Painel Administrativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="auth-screen" class="container">
+        <div class="auth-box">
+            <h1>Álbum da Copa</h1>
+            <p class="subtitle">Gerenciador de Figurinhas</p>
+
+            <div class="form-group">
+                <input type="email" id="auth-email" placeholder="E-mail">
+                <input type="password" id="auth-senha" placeholder="Senha">
+            </div>
+
+            <div class="auth-buttons">
+                <button id="btn-login" class="btn-primary">Entrar com E-mail</button>
+                <button id="btn-cadastro" class="btn-secondary">Criar Conta</button>
+                <div class="divider">ou</div>
+                <button id="btn-google" class="btn-google">
+                    Entrar com o Google
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="dashboard-screen" class="container wide hidden">
+        <header class="main-header">
+            <h2>Painel Álbum da Copa</h2>
+            <div class="user-info">
+                <span id="user-display-name">Carregando...</span>
+                <button id="btn-logout" class="btn-logout">Sair</button>
+            </div>
+        </header>
+
+        <div class="dashboard-layout">
+            <section class="admin-sidebar">
+                <h3>Cadastrar Nova Figurinha</h3>
+                <div class="form-group">
+                    <label for="figurinha-nome">Nome do Jogador</label>
+                    <input type="text" id="figurinha-nome" placeholder="Ex: Lionel Messi">
+
+                    <label for="figurinha-pais">País</label>
+                    <select id="figurinha-pais">
+                        <option value="">Selecione o país</option>
+                        <option value="África do Sul">África do Sul</option>
+                        <option value="Alemanha">Alemanha</option>
+                        <option value="Argélia">Argélia</option>
+                        <option value="Arábia Saudita">Arábia Saudita</option>
+                        <option value="Argentina">Argentina</option>
+                        <option value="Austrália">Austrália</option>
+                        <option value="Áustria">Áustria</option>
+                        <option value="Bélgica">Bélgica</option>
+                        <option value="Bósnia e Herzegovina">Bósnia e Herzegovina</option>
+                        <option value="Brasil">Brasil</option>
+                        <option value="Cabo Verde">Cabo Verde</option>
+                        <option value="Canadá">Canadá</option>
+                        <option value="Catar">Catar</option>
+                        <option value="Colômbia">Colômbia</option>
+                        <option value="Coreia do Sul">Coreia do Sul</option>
+                        <option value="Costa do Marfim">Costa do Marfim</option>
+                        <option value="Croácia">Croácia</option>
+                        <option value="Curaçao">Curaçao</option>
+                        <option value="Egito">Egito</option>
+                        <option value="Equador">Equador</option>
+                        <option value="Escócia">Escócia</option>
+                        <option value="Espanha">Espanha</option>
+                        <option value="EUA">EUA</option>
+                        <option value="França">França</option>
+                        <option value="Gana">Gana</option>
+                        <option value="Haiti">Haiti</option>
+                        <option value="Holanda">Holanda</option>
+                        <option value="Inglaterra">Inglaterra</option>
+                        <option value="Irã">Irã</option>
+                        <option value="Iraque">Iraque</option>
+                        <option value="Japão">Japão</option>
+                        <option value="Jordânia">Jordânia</option>
+                        <option value="Marrocos">Marrocos</option>
+                        <option value="México">México</option>
+                        <option value="Noruega">Noruega</option>
+                        <option value="Nova Zelândia">Nova Zelândia</option>
+                        <option value="Panamá">Panamá</option>
+                        <option value="Paraguai">Paraguai</option>
+                        <option value="Portugal">Portugal</option>
+                        <option value="República Democrática do Congo">República Democrática do Congo</option>
+                        <option value="República Tcheca">República Tcheca</option>
+                        <option value="Senegal">Senegal</option>
+                        <option value="Suécia">Suécia</option>
+                        <option value="Suíça">Suíça</option>
+                        <option value="Tunísia">Tunísia</option>
+                        <option value="Turquia">Turquia</option>
+                        <option value="Uruguai">Uruguai</option>
+                        <option value="Uzbequistão">Uzbequistão</option>
+                    </select>
+
+                    <label for="figurinha-posicao">Posição</label>
+                    <select id="figurinha-posicao">
+                        <option value="Goleiro">Goleiro</option>
+                        <option value="Zagueiro">Zagueiro</option>
+                        <option value="Lateral">Lateral</option>
+                        <option value="Volante">Volante</option>
+                        <option value="Meio-Campo">Meio-Campo</option>
+                        <option value="Atacante">Atacante</option>
+                    </select>
+
+                    <label for="figurinha-numero">Número do Jogador</label>
+                    <input type="number" id="figurinha-numero" placeholder="Ex: 10" min="1" max="99">
+
+                    <label for="figurinha-imagem">Link da Imagem (Opcional)</label>
+                    <input type="url" id="figurinha-imagem" placeholder="http://...">
+                </div>
+                <button id="btn-cadastrar" class="btn-primary">Adicionar ao Álbum</button>
+            </section>
+
+            <section class="menu-view">
+                <h3>Figurinhas Cadastradas</h3>
+                <div class="figurinha-grid" id="figurinha-grid">
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
